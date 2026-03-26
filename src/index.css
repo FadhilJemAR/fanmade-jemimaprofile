@@ -1,1 +1,12 @@
-@import "tailwindcss"
+@import "tailwindcss";
+
+/* font faces */
+
+@font-face {
+    font-family: 'waffle';
+    src: url('./font/waffle-soft.otf');
+}
+
+@theme {
+     --font-waffle: "waffle", sans-serif;
+}
