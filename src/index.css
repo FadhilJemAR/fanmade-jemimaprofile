@@ -9,4 +9,6 @@
 
 @theme {
      --font-waffle: "waffle", sans-serif;
+     --breakpoint-xs:30rem;
 }
+
