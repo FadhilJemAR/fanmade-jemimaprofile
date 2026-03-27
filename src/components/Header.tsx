@@ -12,10 +12,11 @@ export default function Header(){
             </button>
             <nav className="hidden md:block md:text-sm md:font-waffle md:mr-10">
                 <ul className="flex gap-x-5">
-                    <li><a className="px-4 py-2 text-white bg-black">Galeri</a></li>
-                    <li><a>Tentang</a></li>
-                    <li><a>Rekap</a></li>
-                    <li><a>Media</a></li>
+                    <li className="hover:scale-110 hover:cursor-pointer duration-200"><a className="px-4 py-2 text-white bg-black ">Galeri</a></li>
+                    {['Tentang','Rekap','Media'].map((value:string,index:number)=>(
+                      <li key={index} className=" relative hover:cursor-pointer after:content-[''] after:left-0 after:-bottom-1 after:w-0 after:absolute after:h-0.5 after:bg-black hover:after:w-full after:duration-200 after:ease-in-out "><a>{value}</a></li>
+                    ))}
+                   
                 </ul>
             </nav>
         </header>
