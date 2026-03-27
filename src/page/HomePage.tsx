@@ -1,12 +1,15 @@
 import AboutSection from "../components/AboutSection";
 import HeroSection from "../components/HeroSection";
+import RecapSection from "../components/RecapSection";
 
 export default function HomePage(){
     return(
-       <main>
+       <main >
          <HeroSection/>
-          <div className="w-full h-15 bg-dark-indigo"></div>
+         <div className="w-full h-15 bg-dark-indigo"></div>
          <AboutSection/>
+         <div className="w-full h-20 bg-dark-indigo"></div>
+         <RecapSection/>
        </main>
     )
 }
