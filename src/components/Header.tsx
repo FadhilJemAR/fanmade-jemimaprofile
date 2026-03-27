@@ -2,7 +2,7 @@ import { Menu, Origami } from "lucide-react";
 
 export default function Header(){
     return(
-        <header className="sticky top-0 py-4 px-6 w-full flex justify-between items-center z-99 bg-white">
+        <header className="sticky top-0 py-5 px-6 w-full flex justify-between items-center z-99 bg-white">
             <div aria-label="Judul" className="flex items-center gap-2 ">
                 <Origami size={30}/>
                 <h1 className="font-waffle">Jemima Evodie</h1>
