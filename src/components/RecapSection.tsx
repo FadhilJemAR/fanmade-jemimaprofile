@@ -11,7 +11,7 @@ const StatNumber = ({ value }: { value: number }) => {
   useEffect(() => {
     if (isInView) {
       let start = 0;
-      const duration = 2; // detik
+      const duration = 1; // detik
       const increment = value / (duration * 60);
       const timer = setInterval(() => {
         start += increment;
@@ -37,7 +37,7 @@ export default function RecapSection() {
   ];
 
   return (
-    <section id="recap-section" className="w-full pt-20 bg-[url('../public/assets/Recap-Section.webp')]  bg-fixed bg-center  bg-no-repeat  ">
+    <section id="recap-section" className="w-full pt-20 bg-[url('/assets/Recap-Section.webp')]  bg-fixed bg-center  bg-no-repeat relative ">
       <div className="container mx-auto px-6">
         
         <motion.div 

@@ -3,7 +3,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero-section"
-      className="relative bg-[url('../public/assets/Hero-Section.webp')] bg-no-repeat bg-cover  h-60 bg-top-left xs:h-80 md:h-110 lg:bg-bottom overflow-y-clip"
+      className="relative bg-[url('/assets/Hero-Section.webp')] bg-no-repeat bg-cover  h-60 bg-top-left xs:h-80 md:h-110 lg:bg-bottom overflow-y-clip"
       aria-label="hero-section"
     >
       <motion.img
