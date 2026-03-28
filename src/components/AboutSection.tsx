@@ -21,6 +21,7 @@ export default function AboutSection() {
     <section 
       ref={ref} 
       className="w-full py-20 px-5 overflow-hidden relative bg-white min-h-screen flex flex-col items-center"
+      id='about-section'
     >
       <motion.img 
         src="/assets/Left-Curtain.webp" 

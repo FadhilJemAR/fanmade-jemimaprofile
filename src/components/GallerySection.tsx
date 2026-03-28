@@ -20,7 +20,7 @@ export default function ActiveGallery() {
  
 
   return (
-    <section className="w-full py-32 bg-white overflow-hidden flex flex-col items-center" aria-label="Galeri Jemima">
+    <section id="gallery-section" className="w-full py-32 bg-white overflow-hidden flex flex-col items-center" aria-label="Galeri Jemima">
       <div className="mb-20 text-center" >
         <h2 className="font-serif text-4xl text-dark-indigo">Jemima's Gallery</h2>
         <p className="text-gray-400 text-xs tracking-[0.3em] mt-3 uppercase">Click a moment to focus</p>

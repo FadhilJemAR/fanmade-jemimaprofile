@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+
+html{
+    scroll-behavior: smooth;
+}
 /* font faces */
 
 @font-face {
