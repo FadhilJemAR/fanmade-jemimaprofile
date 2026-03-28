@@ -12,25 +12,25 @@ export default function AboutSection() {
   });
 
   const springConfig = { stiffness: 100, damping: 30, restDelta: 0.001 };
-  
-  const xLeftCurtain = useSpring(useTransform(scrollYProgress, [0, 0.4], [0, -150]), springConfig);
-  const xRightCurtain = useSpring(useTransform(scrollYProgress, [0, 0.4], [0, 150]), springConfig);
+  const screenWidth = window.innerWidth;
+  const xLeftCurtain = useSpring(useTransform(scrollYProgress, [0, 0.4], [0, screenWidth>900?-170 :-100]), springConfig);
+  const xRightCurtain = useSpring(useTransform(scrollYProgress, [0, 0.4], [0, screenWidth>900?170 :100]), springConfig);
   const yJemima = useSpring(useTransform(scrollYProgress, [0.1, 0.5], [150, 0]), springConfig);
 
   return (
     <section 
       ref={ref} 
-      className="w-full py-15 px-5 overflow-hidden relative bg-white min-h-screen flex flex-col items-center"
+      className="w-full py-20 px-5 overflow-hidden relative bg-white min-h-screen flex flex-col items-center"
     >
       <motion.img 
         src="/assets/Left-Curtain.webp" 
         style={{ x: xLeftCurtain }} 
-        className="absolute -top-2 left-12 z-30 h-1/3 w-1/2 xs:h-1/2 xs:left-0 object-cover object-right pointer-events-none " 
+        className="absolute top-0 left-0 z-30 h-1/3 w-1/2 xs:h-1/2 object-cover object-right pointer-events-none " 
       />
       <motion.img 
         src="/assets/Right-Curtain.webp" 
         style={{ x: xRightCurtain }} 
-         className="absolute -top-2 right-12 z-30 h-1/3 w-1/2 xs:h-1/2 xs:right-0 object-cover object-right pointer-events-none " 
+         className="absolute top-0 right-0 z-30 h-1/3 w-1/2 xs:h-1/2  object-cover object-right pointer-events-none " 
       />
 
       <div className='flex justify-center font-serif text-3xl md:text-5xl tracking-widest z-1 mt-10'>

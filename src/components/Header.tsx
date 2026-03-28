@@ -5,7 +5,7 @@ export default function Header(){
         <header className="sticky top-0 py-5 px-6 w-full flex justify-between items-center z-99 bg-white">
             <div aria-label="Judul" className="flex items-center gap-2 ">
                 <Origami size={30}/>
-                <h1 className="font-waffle">Jemima Evodie</h1>
+                <h1 className="font-serif font-semibold">Jemima Evodie</h1>
             </div>
             <button className="flex flex-col justify-around md:hidden">
               <Menu size={25}/>
