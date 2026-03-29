@@ -36,7 +36,7 @@ export default function RecapSection() {
   ];
 
   return (
-    <section id="recap-section" className="w-full pt-20 bg-[url('/assets/Recap-Section-Bg.webp')]  bg-fixed bg-center  bg-no-repeat relative ">
+    <section id="recap-section" className="w-full pt-20 bg-[url('/assets/Recap-Section-Bg.webp')]  bg-fixed bg-center  bg-no-repeat relative " aria-label="Bagian rekap aktivitas Jemima">
       <div className="container mx-auto px-6">
         
         <motion.div 

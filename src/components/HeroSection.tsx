@@ -4,7 +4,7 @@ export default function HeroSection() {
     <section
       id="hero-section"
       className="relative bg-[url('/assets/Hero-Section-Bg.webp')] bg-no-repeat bg-cover  h-60 bg-top-left xs:h-80 md:h-110 lg:bg-bottom overflow-y-clip scroll-mt-20 "
-      aria-label="hero-section"
+      aria-label="Bagian hero"
     >
       <motion.img
         alt="merpati"

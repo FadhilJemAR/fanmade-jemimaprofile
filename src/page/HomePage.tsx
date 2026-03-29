@@ -5,7 +5,7 @@ import RecapSection from "../components/RecapSection";
 
 export default function HomePage(){
     return(
-       <main >
+       <main aria-label="Konten utama halaman profil Jemima">
          <HeroSection/>
          <div className="w-full h-15 bg-dark-indigo"></div>
          <AboutSection/>

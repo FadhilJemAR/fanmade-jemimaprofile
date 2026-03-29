@@ -22,6 +22,7 @@ export default function AboutSection() {
       ref={ref} 
       className="w-full py-20 px-5 overflow-hidden relative bg-white min-h-screen flex flex-col items-center "
       id='about-section'
+      aria-label="Bagian tentang Jemima Evodie"
     >
       <motion.img 
         src="/assets/Left-Curtain.webp" 

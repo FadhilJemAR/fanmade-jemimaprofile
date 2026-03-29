@@ -15,6 +15,7 @@ export default function Footer() {
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8 }}
       className="bg-dark-indigo text-white py-16 px-6 relative overflow-hidden"
+      aria-label="Footer dengan tautan media sosial dan navigasi cepat"
     >
       {/* Background Pattern (Opsional, biar gak terlalu polos) */}
       <div 
