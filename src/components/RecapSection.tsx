@@ -1,6 +1,5 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
-import { Theater, Tv, Disc } from "lucide-react"; // Install lucide-react dulu
 
 // Komponen Kecil buat Angka yang Jalan
 const StatNumber = ({ value }: { value: number }) => {
@@ -31,9 +30,9 @@ const StatNumber = ({ value }: { value: number }) => {
 
 export default function RecapSection() {
   const stats = [
-    { label: "Theater Shows", value: 24, icon: <Theater className="w-6 h-6" />, color: "bg-blue-500" },
-    { label: "IDN Live", value: 42, icon: <Tv className="w-6 h-6" />, color: "bg-red-500" },
-    { label: "Showroom", value: 18, icon: <Disc className="w-6 h-6" />, color: "bg-purple-500" },
+    { label: "Theater Shows", value: 24, icon: <img  src="/assets/logo/JKT48.svg" alt="JKT48 Logo" className="h-12 w-12 object-cover " />, color: "bg-blue-500" },
+    { label: "IDN Live", value: 42, icon: <img  src="/assets/logo/IDN.svg" alt="IDN Logo" className="h-12 w-12 object-cover " />, color: "bg-red-500" },
+    { label: "Showroom", value: 18, icon: <img  src="/assets/logo/Showroom.svg" alt="Showroom Logo" className="h-12 w-12 object-cover " />, color: "bg-purple-500" },
   ];
 
   return (
@@ -61,7 +60,7 @@ export default function RecapSection() {
               aria-label={item.label}
             >
               {/* Icon Glow Effect */}
-              <div className={`p-4 rounded-full ${item.color} mb-6 shadow-lg shadow-white/5 group-hover:scale-110 transition-transform duration-300`}>
+              <div className={`rounded-full ${item.color} mb-6 shadow-lg shadow-white/5 group-hover:scale-110 transition-transform duration-300 h-12 w-12 relative overflow-hidden`}>
                 {item.icon}
               </div>
 
