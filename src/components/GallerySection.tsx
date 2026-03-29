@@ -12,7 +12,7 @@ const photos = [
 ];
 
 export default function ActiveGallery() {
-  const [activeIndex, setActiveIndex] = useState(2);
+  const [activeIndex, setActiveIndex] = useState<number>(2);
 
   
   const spacing = 240; // Jarak antar pusat kartu (pixel)

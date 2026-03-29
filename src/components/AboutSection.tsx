@@ -4,7 +4,7 @@ import { useTransform, useScroll, motion, useSpring } from 'framer-motion';
 import { useRef } from 'react';
 
 export default function AboutSection() {
-  const ref = useRef<HTMLElement>(null);
+  const ref = useRef<HTMLElement | null>(null);
   
   const { scrollYProgress } = useScroll({
     target: ref,
